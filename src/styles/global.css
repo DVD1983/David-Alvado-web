@@ -12,8 +12,8 @@
   --color-secondary: #8B5CF6;
   --color-header: #1E1033;
   --color-header-border: #3B2466;
-  --color-prefooter: #1E1033;
-  --color-prefooter-border: #3B2466;
+  --color-prefooter: #13294B;
+  --color-prefooter-border: #1E4D8C;
   --color-info: #3B82F6;
   --color-success: #22C55E;
   --color-error: #EF4444;
@@ -27,8 +27,8 @@
   --color-muted: #64748B;
   --color-header: #F3E8FF;
   --color-header-border: #E9D5FF;
-  --color-prefooter: #FFF3E0;
-  --color-prefooter-border: #FFE0B2;
+  --color-prefooter: #E0ECFF;
+  --color-prefooter-border: #B2CFFF;
 }
 
 @keyframes float {
