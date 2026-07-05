@@ -1,0 +1,35 @@
+<header class="fixed top-0 left-0 right-0 z-50 border-b border-prefooter-border bg-prefooter/80 backdrop-blur-lg transition-colors">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+    <a href="/" class="text-xl font-bold text-text hover:text-primary transition-colors">
+      David<span class="text-primary">Alvado</span>
+    </a>
+    <div class="flex items-center gap-8">
+      <div class="hidden sm:flex items-center gap-8">
+        <a href="/" class="text-muted hover:text-text transition-colors text-sm font-bold">Inicio</a>
+        <a href="/proyectos" class="text-muted hover:text-text transition-colors text-sm font-bold">Proyectos</a>
+        <a href="/blog" class="text-muted hover:text-text transition-colors text-sm font-bold">Blog</a>
+        <a href="/servicios" class="text-muted hover:text-text transition-colors text-sm font-bold">Servicios</a>
+        <a href="/contacto" class="bg-primary hover:bg-primary/80 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors">
+          Contacto
+        </a>
+      </div>
+      <button id="theme-toggle" class="text-muted hover:text-text transition-colors text-xl p-2" aria-label="Cambiar tema">
+        <span id="theme-icon">🌙</span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<script>
+  const toggle = document.getElementById('theme-toggle');
+  const icon = document.getElementById('theme-icon');
+  const html = document.documentElement;
+
+  toggle.addEventListener('click', () => {
+    const current = html.getAttribute('data-theme');
+    const next = current === 'dark' ? 'light' : 'dark';
+    html.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    icon.textContent = next === 'dark' ? '🌙' : '☀️';
+  });
+</script>

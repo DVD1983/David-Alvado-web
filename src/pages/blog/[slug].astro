@@ -1,0 +1,41 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+export async function getStaticPaths() {
+  const modules = import.meta.glob('../../../content/blog/*.md', { eager: true });
+  return Object.entries(modules).map(([filepath, mod]) => {
+    const slug = filepath.split('/').pop()?.replace('.md', '') || '';
+    return { params: { slug }, props: { entry: mod } };
+  });
+}
+
+const { entry } = Astro.props;
+const { frontmatter } = entry;
+const fecha = new Date(frontmatter.fecha).toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: 'numeric' });
+---
+
+<Layout>
+  <section class="pt-32 pb-24 relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-emerald-50/20 via-teal-50/15 to-cyan-50/20 dark:from-fondo dark:via-fondo dark:to-fondo" />
+    <div class="absolute top-1/4 right-1/3 w-64 h-64 bg-teal-200/15 dark:bg-teal-500/5 rounded-full blur-3xl" />
+    <div class="absolute bottom-1/4 left-1/3 w-64 h-64 bg-rose-200/10 dark:bg-rose-500/5 rounded-full blur-3xl" />
+    <div class="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <a href="/blog" class="text-muted hover:text-teal-500 transition-colors text-sm mb-8 inline-block">&larr; Volver al blog</a>
+      <article class="mt-4 bg-fondo/80 backdrop-blur-sm border border-border rounded-2xl p-8">
+        <div class="text-muted text-sm mb-4">{fecha}</div>
+        <h1 class="text-3xl sm:text-4xl font-bold text-text mb-4">{frontmatter.titulo}</h1>
+        <p class="text-muted text-lg mb-8">{frontmatter.excerpt}</p>
+        {frontmatter.tags && (
+          <div class="flex flex-wrap gap-2 mb-8">
+            {frontmatter.tags.map((tag) => (
+              <span class="text-sm bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 px-3 py-1 rounded-full font-medium">{tag}</span>
+            ))}
+          </div>
+        )}
+        <div class="prose prose-invert max-w-none">
+          <entry.Content />
+        </div>
+      </article>
+    </div>
+  </section>
+</Layout>
