@@ -1,13 +1,92 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
-  <rect width="800" height="500" fill="url(#bg)"/>
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" style="stop-color:#f97316;stop-opacity:1"/>
       <stop offset="100%" style="stop-color:#ea580c;stop-opacity:1"/>
     </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#fefce8;stop-opacity:1"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.15"/>
+    </filter>
   </defs>
-  <text x="400" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" font-weight="bold" fill="white">Restaurante Web</text>
-  <text x="400" y="260" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" fill="rgba(255,255,255,0.8)">Sitio de restaurante</text>
-  <rect x="280" y="290" width="240" height="50" rx="8" fill="rgba(255,255,255,0.2)"/>
-  <text x="400" y="323" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="white">imagen de muestra</text>
+  
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#bg)"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="720" cy="80" r="120" fill="rgba(255,255,255,0.05)"/>
+  <circle cx="80" cy="420" r="180" fill="rgba(255,255,255,0.03)"/>
+  
+  <!-- Browser window -->
+  <rect x="100" y="50" width="600" height="390" rx="12" fill="url(#card)" filter="url(#shadow)"/>
+  
+  <!-- Browser chrome -->
+  <rect x="100" y="50" width="600" height="40" rx="12" fill="#fef3c7"/>
+  <rect x="100" y="78" width="600" height="2" fill="#fde68a"/>
+  <circle cx="124" cy="70" r="6" fill="#ef4444"/>
+  <circle cx="144" cy="70" r="6" fill="#eab308"/>
+  <circle cx="164" cy="70" r="6" fill="#22c55e"/>
+  
+  <!-- Navigation -->
+  <rect x="120" y="100" width="70" height="8" rx="2" fill="#f97316"/>
+  <rect x="210" y="102" width="45" height="6" rx="2" fill="#d4a574"/>
+  <rect x="275" y="102" width="45" height="6" rx="2" fill="#d4a574"/>
+  <rect x="340" y="102" width="45" height="6" rx="2" fill="#d4a574"/>
+  <rect x="405" y="102" width="45" height="6" rx="2" fill="#d4a574"/>
+  <rect x="600" y="98" width="80" height="16" rx="4" fill="#f97316"/>
+  
+  <!-- Hero with food image placeholder -->
+  <rect x="120" y="125" width="280" height="100" rx="8" fill="#fed7aa"/>
+  <circle cx="260" cy="165" r="30" fill="#f97316" opacity="0.4"/>
+  <rect x="240" y="200" width="40" height="8" rx="2" fill="#f97316" opacity="0.5"/>
+  
+  <!-- Menu preview -->
+  <rect x="420" y="125" width="260" height="100" rx="8" fill="#fff7ed"/>
+  <rect x="440" y="140" width="100" height="8" rx="2" fill="#1e293b"/>
+  <rect x="440" y="156" width="220" height="6" rx="2" fill="#d4a574"/>
+  <rect x="440" y="170" width="220" height="6" rx="2" fill="#d4a574"/>
+  <rect x="440" y="184" width="180" height="6" rx="2" fill="#d4a574"/>
+  <rect x="440" y="200" width="80" height="14" rx="4" fill="#f97316"/>
+  
+  <!-- Menu items grid -->
+  <rect x="120" y="240" width="120" height="90" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1"/>
+  <rect x="130" y="250" width="100" height="50" rx="6" fill="#fed7aa"/>
+  <circle cx="180" cy="275" r="15" fill="#f97316" opacity="0.3"/>
+  <rect x="130" y="308" width="70" height="6" rx="2" fill="#1e293b"/>
+  <rect x="130" y="318" width="50" height="5" rx="2" fill="#f97316"/>
+  
+  <rect x="256" y="240" width="120" height="90" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1"/>
+  <rect x="266" y="250" width="100" height="50" rx="6" fill="#fed7aa"/>
+  <circle cx="316" cy="275" r="15" fill="#f97316" opacity="0.3"/>
+  <rect x="266" y="308" width="70" height="6" rx="2" fill="#1e293b"/>
+  <rect x="266" y="318" width="50" height="5" rx="2" fill="#f97316"/>
+  
+  <rect x="392" y="240" width="120" height="90" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1"/>
+  <rect x="402" y="250" width="100" height="50" rx="6" fill="#fed7aa"/>
+  <circle cx="452" cy="275" r="15" fill="#f97316" opacity="0.3"/>
+  <rect x="402" y="308" width="70" height="6" rx="2" fill="#1e293b"/>
+  <rect x="402" y="318" width="50" height="5" rx="2" fill="#f97316"/>
+  
+  <rect x="528" y="240" width="120" height="90" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1"/>
+  <rect x="538" y="250" width="100" height="50" rx="6" fill="#fed7aa"/>
+  <circle cx="588" cy="275" r="15" fill="#f97316" opacity="0.3"/>
+  <rect x="538" y="308" width="70" height="6" rx="2" fill="#1e293b"/>
+  <rect x="538" y="318" width="50" height="5" rx="2" fill="#f97316"/>
+  
+  <!-- Reservation button -->
+  <rect x="280" y="350" width="240" height="32" rx="6" fill="#f97316"/>
+  <text x="400" y="371" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="500" fill="white">Reservar Mesa</text>
+  
+  <!-- Footer -->
+  <rect x="120" y="395" width="560" height="1" fill="#fde68a"/>
+  <rect x="120" y="410" width="50" height="6" rx="2" fill="#d4a574"/>
+  <rect x="190" y="410" width="50" height="6" rx="2" fill="#d4a574"/>
+  <rect x="260" y="410" width="50" height="6" rx="2" fill="#d4a574"/>
+  <rect x="620" y="406" width="40" height="14" rx="3" fill="#f97316" opacity="0.3"/>
+  
+  <!-- Title -->
+  <text x="400" y="470" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="white">Restaurante Web</text>
 </svg>

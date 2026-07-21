@@ -1,13 +1,79 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
-  <rect width="800" height="500" fill="url(#bg)"/>
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" style="stop-color:#f97316;stop-opacity:1"/>
-      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#ea580c;stop-opacity:1"/>
     </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#fff7ed;stop-opacity:1"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.15"/>
+    </filter>
   </defs>
-  <text x="400" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" font-weight="bold" fill="white">¿Por qué tener web?</text>
-  <text x="400" y="260" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" fill="rgba(255,255,255,0.8)">Artículo de blog</text>
-  <rect x="280" y="290" width="240" height="50" rx="8" fill="rgba(255,255,255,0.2)"/>
-  <text x="400" y="323" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="white">imagen de muestra</text>
+  
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#bg)"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="720" cy="80" r="120" fill="rgba(255,255,255,0.05)"/>
+  <circle cx="80" cy="420" r="180" fill="rgba(255,255,255,0.03)"/>
+  
+  <!-- Main card -->
+  <rect x="120" y="60" width="560" height="340" rx="16" fill="url(#card)" filter="url(#shadow)"/>
+  
+  <!-- Website mockup -->
+  <rect x="160" y="100" width="480" height="260" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  
+  <!-- Browser chrome -->
+  <rect x="160" y="100" width="480" height="30" rx="8" fill="#f1f5f9"/>
+  <rect x="160" y="120" width="480" height="2" fill="#e2e8f0"/>
+  <circle cx="180" cy="115" r="5" fill="#ef4444"/>
+  <circle cx="196" cy="115" r="5" fill="#eab308"/>
+  <circle cx="212" cy="115" r="5" fill="#22c55e"/>
+  
+  <!-- Address bar -->
+  <rect x="230" y="108" width="300" height="14" rx="3" fill="#e2e8f0"/>
+  <rect x="240" y="111" width="100" height="6" rx="2" fill="#94a3b8"/>
+  
+  <!-- Website content -->
+  <rect x="180" y="140" width="440" height="20" rx="4" fill="#1e293b"/>
+  <rect x="180" y="170" width="300" height="8" rx="2" fill="#94a3b8"/>
+  <rect x="180" y="186" width="350" height="8" rx="2" fill="#94a3b8"/>
+  <rect x="180" y="202" width="280" height="8" rx="2" fill="#94a3b8"/>
+  
+  <!-- CTA Button -->
+  <rect x="180" y="224" width="120" height="24" rx="6" fill="#f97316"/>
+  <rect x="310" y="224" width="120" height="24" rx="6" fill="transparent" stroke="#f97316" stroke-width="2"/>
+  
+  <!-- Stats cards -->
+  <rect x="180" y="260" width="100" height="60" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1"/>
+  <rect x="200" y="272" width="60" height="8" rx="2" fill="#f97316"/>
+  <rect x="200" y="288" width="40" height="6" rx="2" fill="#d4a574"/>
+  
+  <rect x="296" y="260" width="100" height="60" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1"/>
+  <rect x="316" y="272" width="60" height="8" rx="2" fill="#f97316"/>
+  <rect x="316" y="288" width="40" height="6" rx="2" fill="#d4a574"/>
+  
+  <rect x="412" y="260" width="100" height="60" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1"/>
+  <rect x="432" y="272" width="60" height="8" rx="2" fill="#f97316"/>
+  <rect x="432" y="288" width="40" height="6" rx="2" fill="#d4a574"/>
+  
+  <!-- Benefits icons -->
+  <circle cx="220" cy="340" r="20" fill="#fef3c7"/>
+  <rect x="212" y="334" width="16" height="12" rx="2" fill="#f97316" opacity="0.6"/>
+  
+  <circle cx="320" cy="340" r="20" fill="#fef3c7"/>
+  <rect x="312" y="334" width="16" height="12" rx="2" fill="#f97316" opacity="0.6"/>
+  
+  <circle cx="420" cy="340" r="20" fill="#fef3c7"/>
+  <rect x="412" y="334" width="16" height="12" rx="2" fill="#f97316" opacity="0.6"/>
+  
+  <circle cx="520" cy="340" r="20" fill="#fef3c7"/>
+  <rect x="512" y="334" width="16" height="12" rx="2" fill="#f97316" opacity="0.6"/>
+  
+  <!-- Title -->
+  <text x="400" y="440" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="600" fill="white">¿Por qué tu negocio necesita web?</text>
+  <text x="400" y="465" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="rgba(255,255,255,0.8)">Artículo de Blog</text>
 </svg>
